@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trades &amp; P&amp;L</title><style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b0b0b; color: #efefef; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1280px; margin: 0 auto; padding: 28px 20px 48px; }
+nav { display: flex; gap: 20px; margin-bottom: 20px; border-bottom: 1px solid #303030; }
+nav a { padding: 8px 0; margin-bottom: -1px; color: #9c9c9c; text-decoration: none; border-bottom: 2px solid transparent; }
+nav a:hover { color: #efefef; } nav a[aria-current] { color: #efefef; font-weight: 600; border-color: #338ced; }
+h1 { font-size: 24px; margin: 0; } h2 { font-size: 17px; margin: 36px 0 4px; } h3 { font-size: 15px; margin: 0; }
+p { margin: 0; } .muted, small { color: #9c9c9c; } small { font-size: 12px; }
+.panel { background: #191919; border: 1px solid rgba(255,255,255,.10); border-radius: 10px; padding: 16px;
+  margin-top: 12px; min-width: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; margin-top: 12px; }
+.cards .panel { margin: 0; }
+.panel header { display: flex; justify-content: space-between; align-items: center; }
+.price { font-size: 30px; font-weight: 600; line-height: 1.3; margin-top: 6px; }
+.badge { font-size: 12px; font-weight: 600; border: 1px solid; border-radius: 6px; padding: 2px 9px; }
+.badge.long { color: #53c556; } .badge.flat { color: #9c9c9c; }
+dl { margin: 12px 0 0; }
+dl div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid #303030; }
+dt { color: #9c9c9c; } dd { margin: 0; text-align: right; }
+.scroll { overflow-x: auto; } .tall { max-height: 520px; overflow-y: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { padding: 7px 10px; text-align: left; white-space: nowrap; border-bottom: 1px solid #303030; }
+thead th { color: #9c9c9c; font-weight: 500; background: #191919; }
+.tall thead th { position: sticky; top: 0; }
+.num td, .num thead th:not(:first-child) { text-align: right; }
+.num td:nth-child(7), .num thead tr:last-child th:nth-child(7) { border-left: 1px solid #474747; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tiles div { display: block; border: 0; padding: 0; } .tiles dd { text-align: left; font-size: 20px; font-weight: 600; }
+summary { color: #9c9c9c; cursor: pointer; }
+.warn { margin-top: 14px; padding: 10px 14px; border: 1px solid #fbb315; border-radius: 8px; }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 16px 0 0; }
+.kpis .panel { display: block; margin: 0; border: 1px solid rgba(255,255,255,.10); padding: 14px 16px; }
+.kpis dd { text-align: left; font-size: 20px; font-weight: 600; }
+.kpis small { display: block; font-weight: 400; }
+.up { color: #00a888; } .down { color: #eb6263; }
+th.r, td.r { text-align: right; }
+.scroll { overscroll-behavior-x: contain; }
+.empty { text-align: center; padding: 40px 16px; color: #9c9c9c; font-size: 16px; }
+@media (max-width: 600px) {
+  main { padding: 16px 12px 32px; }
+  .kpis { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .kpis .panel { padding: 10px 12px; } .kpis dd { font-size: 17px; }
+  .scroll.panel { padding: 4px; }
+}
+</style></head>
+<body><main>
+<nav aria-label="Pages"><a href="index.html">Overview</a><a href="trades.html" aria-current="page">Trades &amp; P&amp;L</a></nav>
+<h1>Trades &amp; P&amp;L</h1>
+<p class="muted">Orders executed by the bot on the Binance Spot Testnet.
+Built 2026-12-22 14:03 UTC.</p>
+
+<dl class="kpis"><div class="panel"><dt>Total Realized P&amp;L</dt><dd>+$0.00<small>+0.00% of cost, before fees</small></dd></div><div class="panel"><dt>Closed Trades</dt><dd>0<small>0 won, 0 lost</small></dd></div><div class="panel"><dt>Win Rate</dt><dd>–<small>of closed trades</small></dd></div><div class="panel"><dt>Profit Factor</dt><dd>–<small>gross win ÷ gross loss</small></dd></div><div class="panel"><dt>Average Win / Loss</dt><dd>– / –<small>per closed trade</small></dd></div><div class="panel"><dt>Open Positions</dt><dd>0<small>tracked by the bot</small></dd></div></dl>
+<div class="panel empty">No executed trades yet — bot is currently FLAT</div>
+</main></body></html>
