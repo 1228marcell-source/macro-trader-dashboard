@@ -18,7 +18,9 @@ p { margin: 0; } .muted, small { color: #9c9c9c; } small { font-size: 12px; }
 .panel header { display: flex; justify-content: space-between; align-items: center; }
 .price { font-size: 30px; font-weight: 600; line-height: 1.3; margin-top: 6px; }
 .badge { font-size: 12px; font-weight: 600; border: 1px solid; border-radius: 6px; padding: 2px 9px; }
-.badge.long { color: #53c556; } .badge.flat { color: #9c9c9c; }
+.badge.long { color: #53c556; } .badge.flat { color: #9c9c9c; } .badge.caution { color: #d28e05; }
+.up { color: #00a888; } .down { color: #eb6263; }
+.fold { margin-top: 36px; } .fold > summary { color: #efefef; font-size: 17px; font-weight: 700; }
 dl { margin: 12px 0 0; }
 dl div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px solid #303030; }
 dt { color: #9c9c9c; } dd { margin: 0; text-align: right; }
@@ -55,7 +57,7 @@ th.r, td.r { text-align: right; }
 <nav aria-label="Pages"><a href="index.html">Overview</a><a href="scanner.html">Market Scanner</a><a href="memecoins.html">Memecoins</a><a href="trades.html" aria-current="page">Trades &amp; P&amp;L</a><a href="self-learning.html">Self-Learning Bot</a></nav>
 <h1>Trades &amp; P&amp;L</h1>
 <p class="muted">Orders executed by the bot on the Binance Spot Testnet.
-Built 2026-12-25 00:15 UTC.</p>
+Built 2026-12-27 00:18 UTC.</p>
 
 <dl class="kpis"><div class="panel"><dt>Total Realized P&amp;L</dt><dd>+$0.00<small>+0.00% of cost, before fees</small></dd></div><div class="panel"><dt>Closed Trades</dt><dd>0<small>0 won, 0 lost</small></dd></div><div class="panel"><dt>Win Rate</dt><dd>–<small>of closed trades</small></dd></div><div class="panel"><dt>Profit Factor</dt><dd>–<small>gross win ÷ gross loss</small></dd></div><div class="panel"><dt>Average Win / Loss</dt><dd>– / –<small>per closed trade</small></dd></div><div class="panel"><dt>Open Positions</dt><dd>0<small>tracked by the bot</small></dd></div></dl>
 <div class="panel empty">No executed trades yet — bot is currently FLAT</div>
