@@ -491,122 +491,41 @@
   [
    1798756358,
    10000.0
+  ],
+  [
+   1798759499,
+   10000.0
   ]
  ],
  "scan": {
-  "at": 1798756358,
-  "scanned": 98,
-  "passed": 2,
-  "rejected": 77,
-  "queued": 19,
+  "at": 1798759499,
+  "scanned": 100,
+  "passed": 0,
+  "rejected": 84,
+  "queued": 16,
   "no_pair": 0,
   "flags": {
-   "thin_liquidity": 27,
+   "thin_liquidity": 29,
    "top10_concentration": 21,
-   "missing_market_data": 10,
-   "lp_unverified": 9,
-   "wash_trading": 8,
-   "low_volume": 8,
-   "lp_not_locked": 7,
+   "missing_market_data": 12,
+   "wash_trading": 11,
+   "low_volume": 10,
+   "lp_not_locked": 8,
+   "lp_unverified": 8,
    "not_a_memecoin": 6,
-   "mint_authority": 5,
+   "mint_authority": 4,
    "freeze_authority": 4,
+   "too_new": 3,
    "cannot_sell": 3,
    "unverified": 3,
    "hollow_market_cap": 3,
-   "too_new": 2,
    "rugcheck_danger": 1,
    "honeypot": 1,
    "high_tax": 1,
    "few_holders": 1
   },
   "errors": [],
-  "radar": [
-   {
-    "chain": "solana",
-    "token": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-    "symbol": "$LEANBOY",
-    "name": "leanboy",
-    "pool": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
-    "dex": "pumpswap",
-    "labels": [],
-    "quote": "SOL",
-    "price": 0.0005917,
-    "liquidity": 58900.73,
-    "volume_24h": 3052995.92,
-    "volume_1h": 196087.23,
-    "market_cap": 591223,
-    "created": 1798730468.0,
-    "age_h": 7.2,
-    "buys_24h": 33826,
-    "sells_24h": 36270,
-    "buys_1h": 1660,
-    "sells_1h": 1629,
-    "change_1h": -30.56,
-    "change_24h": 2177,
-    "security": {
-     "bad": [],
-     "top10": 0.2156,
-     "lp_locked": 1.0,
-     "holders": 9517,
-     "tax": 0.0,
-     "score": 1,
-     "sources": [
-      "RugCheck",
-      "GoPlus"
-     ]
-    },
-    "traders_24h": 10271,
-    "buyers_1h": 930,
-    "buyer_acceleration": 0.9,
-    "surge_1h": 0.56,
-    "surge_3h": 0.47,
-    "signal": "WATCH",
-    "why": "No entry signal on the last closed hour"
-   },
-   {
-    "chain": "solana",
-    "token": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-    "symbol": "AINN",
-    "name": "AI News Network",
-    "pool": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-    "dex": "pumpswap",
-    "labels": [],
-    "quote": "SOL",
-    "price": 0.001324,
-    "liquidity": 94994.76,
-    "volume_24h": 2535693.03,
-    "volume_1h": 52276.05,
-    "market_cap": 1279555,
-    "created": 1798605950.0,
-    "age_h": 41.8,
-    "buys_24h": 21225,
-    "sells_24h": 21405,
-    "buys_1h": 396,
-    "sells_1h": 430,
-    "change_1h": -8.32,
-    "change_24h": 124,
-    "security": {
-     "bad": [],
-     "top10": 0.1646,
-     "lp_locked": 1.0,
-     "holders": 14746,
-     "tax": 0.0,
-     "score": 1,
-     "sources": [
-      "RugCheck",
-      "GoPlus"
-     ]
-    },
-    "traders_24h": 8320,
-    "buyers_1h": 262,
-    "buyer_acceleration": 1.11,
-    "surge_1h": 0.45,
-    "surge_3h": 0.31,
-    "signal": "WATCH",
-    "why": "No entry signal on the last closed hour"
-   }
-  ],
+  "radar": [],
   "traps": [
    {
     "chain": "solana",
@@ -614,9 +533,9 @@
     "symbol": "POPCAT",
     "name": "Popcat",
     "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
-    "liquidity": 2099247.82,
-    "volume_24h": 3856172.62,
-    "age_h": 26761.5,
+    "liquidity": 2064478.36,
+    "volume_24h": 3852505.86,
+    "age_h": 26762.4,
     "bad": [
      [
       "top10_concentration",
@@ -630,9 +549,9 @@
     "symbol": "BANANA",
     "name": "Banana",
     "pool": "0x43DE4318b6EB91a7cF37975dBB574396A7b5B5c6",
-    "liquidity": 2873242.21,
-    "volume_24h": 3362429.6,
-    "age_h": 28901.5,
+    "liquidity": 2775436.07,
+    "volume_24h": 3419294.26,
+    "age_h": 28902.4,
     "bad": [
      [
       "high_tax",
@@ -650,9 +569,9 @@
     "symbol": "KMNO",
     "name": "Kamino",
     "pool": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
-    "liquidity": 1238703.85,
-    "volume_24h": 3306930.08,
-    "age_h": 19500.3,
+    "liquidity": 1236544.87,
+    "volume_24h": 3293963.26,
+    "age_h": 19501.1,
     "bad": [
      [
       "lp_not_locked",
@@ -665,14 +584,30 @@
     ]
    },
    {
+    "chain": "solana",
+    "token": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+    "symbol": "$LEANBOY",
+    "name": "leanboy",
+    "pool": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
+    "liquidity": 70158.5,
+    "volume_24h": 3174049.45,
+    "age_h": 8.1,
+    "bad": [
+     [
+      "unverified",
+      "price history missing"
+     ]
+    ]
+   },
+   {
     "chain": "ethereum",
     "token": "0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44",
     "symbol": "wTAO",
     "name": "Wrapped TAO",
     "pool": "0x433a00819C771b33FA7223a5B3499b24FBCd1bBC",
-    "liquidity": 1539555.12,
-    "volume_24h": 2100737.24,
-    "age_h": 34341.4,
+    "liquidity": 1536775.21,
+    "volume_24h": 2072411.11,
+    "age_h": 34342.3,
     "bad": [
      [
       "mint_authority",
@@ -690,9 +625,9 @@
     "symbol": "ICNT",
     "name": "Impossible Cloud Network Token",
     "pool": "0x9331F571F79d1E186a095C93756b5680a43932AC",
-    "liquidity": 132992.26,
-    "volume_24h": 1307732.1,
-    "age_h": 13134.2,
+    "liquidity": 133599.51,
+    "volume_24h": 1302299.17,
+    "age_h": 13135.1,
     "bad": [
      [
       "mint_authority",
@@ -718,41 +653,13 @@
    },
    {
     "chain": "ethereum",
-    "token": "0xca14007eff0db1f8135f4c25b34de49ab0d42766",
-    "symbol": "STRK",
-    "name": "StarkNet Token",
-    "pool": "0x06b3bf476b472ee9892ed93a668fa9ca64b85f2b2521e28fc00fb28612be0ead",
-    "liquidity": 269295.95,
-    "volume_24h": 1249835.51,
-    "age_h": 2141.0,
-    "bad": [
-     [
-      "mint_authority",
-      "new tokens can be minted"
-     ],
-     [
-      "lp_unverified",
-      "no LP lock data for this pool"
-     ],
-     [
-      "top10_concentration",
-      "69.6% > 25%"
-     ],
-     [
-      "hollow_market_cap",
-      "$19,144 market cap per holder"
-     ]
-    ]
-   },
-   {
-    "chain": "ethereum",
     "token": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
     "symbol": "PEPE",
     "name": "Pepe",
     "pool": "0xA43fe16908251ee70EF74718545e4FE6C5cCEc9f",
-    "liquidity": 23453143.71,
-    "volume_24h": 1244851.12,
-    "age_h": 32573.2,
+    "liquidity": 23319732.22,
+    "volume_24h": 1202923.98,
+    "age_h": 32574.1,
     "bad": [
      [
       "freeze_authority",
@@ -774,29 +681,13 @@
    },
    {
     "chain": "solana",
-    "token": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-    "symbol": "STONK",
-    "name": "STONK",
-    "pool": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-    "liquidity": 523986.76,
-    "volume_24h": 1103534.99,
-    "age_h": 3395.7,
-    "bad": [
-     [
-      "lp_unverified",
-      "no LP lock data for this pool"
-     ]
-    ]
-   },
-   {
-    "chain": "solana",
     "token": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
     "symbol": "ANSEM",
     "name": "The Black Bull",
     "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
-    "liquidity": 663527.83,
-    "volume_24h": 1084731.42,
-    "age_h": 4753.5,
+    "liquidity": 665473.63,
+    "volume_24h": 1086076.95,
+    "age_h": 4754.3,
     "bad": [
      [
       "top10_concentration",
@@ -810,13 +701,29 @@
    },
    {
     "chain": "solana",
+    "token": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "symbol": "STONK",
+    "name": "STONK",
+    "pool": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+    "liquidity": 521712.41,
+    "volume_24h": 1060877.34,
+    "age_h": 3396.6,
+    "bad": [
+     [
+      "lp_unverified",
+      "no LP lock data for this pool"
+     ]
+    ]
+   },
+   {
+    "chain": "solana",
     "token": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
     "symbol": "USELESS",
     "name": "USELESS COIN",
     "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
-    "liquidity": 2568603.15,
-    "volume_24h": 930709.32,
-    "age_h": 14408.2,
+    "liquidity": 2533116.66,
+    "volume_24h": 1008575.66,
+    "age_h": 14409.0,
     "bad": [
      [
       "top10_concentration",
@@ -830,9 +737,9 @@
     "symbol": "AZTEC",
     "name": "AZTEC",
     "pool": "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f",
-    "liquidity": 7933244.95,
-    "volume_24h": 854787.09,
-    "age_h": 9365.2,
+    "liquidity": 7895149.08,
+    "volume_24h": 870878.99,
+    "age_h": 9366.0,
     "bad": [
      [
       "mint_authority",
@@ -866,13 +773,41 @@
    },
    {
     "chain": "ethereum",
+    "token": "0x0b57b7333c43fe900d17a81bddc67c88c825afd6",
+    "symbol": "SDLR",
+    "name": "SDollar",
+    "pool": "0x32B16Ffa899aC5fD40d798AbbAfb4EE59de88Fb1",
+    "liquidity": 635948.35,
+    "volume_24h": 806152.8,
+    "age_h": 3230.8,
+    "bad": [
+     [
+      "freeze_authority",
+      "transfers can be paused"
+     ],
+     [
+      "freeze_authority",
+      "wallets can be blacklisted"
+     ],
+     [
+      "lp_not_locked",
+      "0% locked or burned"
+     ],
+     [
+      "top10_concentration",
+      "78.5% > 25%"
+     ]
+    ]
+   },
+   {
+    "chain": "ethereum",
     "token": "0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c",
     "symbol": "SPX",
     "name": "SPX6900",
     "pool": "0x52c77b0CB827aFbAD022E6d6CAF2C44452eDbc39",
-    "liquidity": 7785351.7,
-    "volume_24h": 721128.9,
-    "age_h": 29611.7,
+    "liquidity": 7719470.29,
+    "volume_24h": 715148.01,
+    "age_h": 29612.5,
     "bad": [
      [
       "freeze_authority",
@@ -886,9 +821,9 @@
     "symbol": "PLAY",
     "name": "Play",
     "pool": "0xf1CaCd7E005B9337C58aAE77BC88d93C635CDF4D",
-    "liquidity": 215113.65,
-    "volume_24h": 692761.35,
-    "age_h": 5796.6,
+    "liquidity": 216052.82,
+    "volume_24h": 681451.83,
+    "age_h": 5797.5,
     "bad": [
      [
       "lp_unverified",
@@ -906,9 +841,9 @@
     "symbol": "PAXG",
     "name": "Paxos Gold",
     "pool": "0x5aE13BAAEF0620FdaE1D355495Dc51a17adb4082",
-    "liquidity": 1832243.06,
-    "volume_24h": 643676.72,
-    "age_h": 39858.7,
+    "liquidity": 1831918.72,
+    "volume_24h": 619666.36,
+    "age_h": 39859.6,
     "bad": [
      [
       "unverified",
@@ -937,42 +872,14 @@
     ]
    },
    {
-    "chain": "ethereum",
-    "token": "0x0b57b7333c43fe900d17a81bddc67c88c825afd6",
-    "symbol": "SDLR",
-    "name": "SDollar",
-    "pool": "0x32B16Ffa899aC5fD40d798AbbAfb4EE59de88Fb1",
-    "liquidity": 635091.05,
-    "volume_24h": 624254.14,
-    "age_h": 3229.9,
-    "bad": [
-     [
-      "freeze_authority",
-      "transfers can be paused"
-     ],
-     [
-      "freeze_authority",
-      "wallets can be blacklisted"
-     ],
-     [
-      "lp_not_locked",
-      "0% locked or burned"
-     ],
-     [
-      "top10_concentration",
-      "78.5% > 25%"
-     ]
-    ]
-   },
-   {
     "chain": "solana",
     "token": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
     "symbol": "TROLL",
     "name": "TROLL",
     "pool": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
-    "liquidity": 1910946.79,
-    "volume_24h": 505790.91,
-    "age_h": 14884.0,
+    "liquidity": 1894308.79,
+    "volume_24h": 495214.17,
+    "age_h": 14884.9,
     "bad": [
      [
       "top10_concentration",
@@ -986,9 +893,9 @@
     "symbol": "Fartcoin ",
     "name": "Fartcoin ",
     "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
-    "liquidity": 3733617.5,
-    "volume_24h": 474609.13,
-    "age_h": 19312.4,
+    "liquidity": 3703337.46,
+    "volume_24h": 472373.72,
+    "age_h": 19313.3,
     "bad": [
      [
       "top10_concentration",
@@ -1002,13 +909,13 @@
     "symbol": "Pnut ",
     "name": "Peanut the Squirrel ",
     "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-    "liquidity": 576253.42,
-    "volume_24h": 400649.48,
-    "age_h": 18991.4,
+    "liquidity": 567536.67,
+    "volume_24h": 382845.8,
+    "age_h": 18992.3,
     "bad": [
      [
       "top10_concentration",
-      "62.7% > 25%"
+      "63.1% > 25%"
      ]
     ]
    },
@@ -1018,9 +925,9 @@
     "symbol": "RED",
     "name": "Redstone",
     "pool": "0x8faf0d741d6c7b9d3295621339aada1d6a5b925dcb10f780084d604ec2092c93",
-    "liquidity": 252733.47,
-    "volume_24h": 354706.93,
-    "age_h": 12247.6,
+    "liquidity": 255825.34,
+    "volume_24h": 347778.56,
+    "age_h": 12248.5,
     "bad": [
      [
       "mint_authority",
@@ -1042,9 +949,9 @@
     "symbol": "noice",
     "name": "noice",
     "pool": "0xeFF7f8Fe083d7a446717B992bf84391253e54789",
-    "liquidity": 215546,
-    "volume_24h": 343485.09,
-    "age_h": 14140.7,
+    "liquidity": 215502.84,
+    "volume_24h": 343666.66,
+    "age_h": 14141.6,
     "bad": [
      [
       "lp_not_locked",
@@ -1052,43 +959,31 @@
      ],
      [
       "top10_concentration",
-      "71.8% > 25%"
+      "70.9% > 25%"
      ]
     ]
    },
    {
-    "chain": "base",
-    "token": "0x5f29bf1588ad90060a5fa99950da88ca60b9f03b",
-    "symbol": "Surplus",
-    "name": "Surplus",
-    "pool": "0x1af8ef710841b8d18637e3e61b1b0bdda8480c472b7d58bacc7564b48c04e19c",
-    "liquidity": 1506665.75,
-    "volume_24h": 207281.3,
-    "age_h": 287.2,
+    "chain": "ethereum",
+    "token": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+    "symbol": "LIT",
+    "name": "Lighter",
+    "pool": "0x8366b1dde4de12c8806985fbb599d408d92d01a6faf2e478cc6bb76189cc00f1",
+    "liquidity": 333530.07,
+    "volume_24h": 197671.45,
+    "age_h": 8348.2,
     "bad": [
-     [
-      "unverified",
-      "GoPlus has no is_mintable"
-     ],
-     [
-      "unverified",
-      "GoPlus has no is_honeypot"
-     ],
-     [
-      "unverified",
-      "GoPlus has no transfer_pausable"
-     ],
-     [
-      "unverified",
-      "GoPlus has no is_blacklisted"
-     ],
      [
       "lp_unverified",
       "no LP lock data for this pool"
      ],
      [
       "top10_concentration",
-      "40.9% > 25%"
+      "60.8% > 25%"
+     ],
+     [
+      "hollow_market_cap",
+      "$168,890 market cap per holder"
      ]
     ]
    },
@@ -1098,9 +993,9 @@
     "symbol": "KEKIUS",
     "name": "Kekius Maximus",
     "pool": "0xFFf8D5fFF6Ee3226fa2F5d7D5D8C3Ff785be9C74",
-    "liquidity": 772500.3,
-    "volume_24h": 188184.26,
-    "age_h": 17947.8,
+    "liquidity": 765923.95,
+    "volume_24h": 181571.82,
+    "age_h": 17948.7,
     "bad": [
      [
       "freeze_authority",
@@ -1118,13 +1013,33 @@
     "symbol": "DOT",
     "name": "Dot",
     "pool": "0x5f547579519beaa158cddd3543604029165f66e86a00c373d0ee90c38784921b",
-    "liquidity": 347751.47,
-    "volume_24h": 137869.81,
-    "age_h": 5237.4,
+    "liquidity": 349103.26,
+    "volume_24h": 136936.05,
+    "age_h": 5238.2,
     "bad": [
      [
       "lp_unverified",
       "no LP lock data for this pool"
+     ]
+    ]
+   },
+   {
+    "chain": "base",
+    "token": "0xc0634090f2fe6c6d75e61be2b949464abb498973",
+    "symbol": "KTA",
+    "name": "Keeta",
+    "pool": "0xd9eDC75a3a797Ec92Ca370F19051BAbebfb2edEe",
+    "liquidity": 1905134.92,
+    "volume_24h": 123466.56,
+    "age_h": 15988.9,
+    "bad": [
+     [
+      "lp_unverified",
+      "no LP lock data for this pool"
+     ],
+     [
+      "top10_concentration",
+      "62.5% > 25%"
      ]
     ]
    },
@@ -1134,9 +1049,9 @@
     "symbol": "ETHFI",
     "name": "ether.fi governance token",
     "pool": "0x06f00544C0bc62E6db10F46D370dFCcDC23d8189",
-    "liquidity": 533420.88,
-    "volume_24h": 126180.04,
-    "age_h": 24440.9,
+    "liquidity": 531825.16,
+    "volume_24h": 122075,
+    "age_h": 24441.8,
     "bad": [
      [
       "lp_not_locked",
@@ -1150,21 +1065,21 @@
    },
    {
     "chain": "base",
-    "token": "0xc0634090f2fe6c6d75e61be2b949464abb498973",
-    "symbol": "KTA",
-    "name": "Keeta",
-    "pool": "0xd9eDC75a3a797Ec92Ca370F19051BAbebfb2edEe",
-    "liquidity": 1916457.72,
-    "volume_24h": 120662.27,
-    "age_h": 15988.0,
+    "token": "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
+    "symbol": "BNKR",
+    "name": "BankrCoin",
+    "pool": "0xAEC085E5A5CE8d96A7bDd3eB3A62445d4f6CE703",
+    "liquidity": 1113919.48,
+    "volume_24h": 74881.81,
+    "age_h": 18210.7,
     "bad": [
      [
-      "lp_unverified",
-      "no LP lock data for this pool"
+      "lp_not_locked",
+      "0% locked or burned"
      ],
      [
       "top10_concentration",
-      "62.5% > 25%"
+      "52.3% > 25%"
      ]
     ]
    },
@@ -1174,8 +1089,8 @@
     "symbol": "GEN",
     "name": "GenLayer",
     "pool": "0x4760B87BD7d5bABEAb498987b94541f00Ce8F04d",
-    "liquidity": 420644.77,
-    "volume_24h": 10766956.98,
+    "liquidity": 428354.06,
+    "volume_24h": 10731625.39,
     "age_h": null,
     "bad": [
      [
@@ -1190,13 +1105,13 @@
     "symbol": "faucet",
     "name": "self-replicating faucet",
     "pool": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
-    "liquidity": 38723.71,
-    "volume_24h": 2989987.55,
-    "age_h": 16.2,
+    "liquidity": 38004.05,
+    "volume_24h": 3008543.81,
+    "age_h": 17.1,
     "bad": [
      [
       "thin_liquidity",
-      "$38,724 < $50,000"
+      "$38,004 < $50,000"
      ]
     ]
    },
@@ -1206,17 +1121,17 @@
     "symbol": "P27",
     "name": "P27",
     "pool": "4YVVfuzJhdR5jGKvsgC8UFGotUwbD2kGPAQBfCVdDmB5",
-    "liquidity": 3306999.45,
-    "volume_24h": 2571950.87,
-    "age_h": 17.9,
+    "liquidity": 3308235.86,
+    "volume_24h": 2589624.67,
+    "age_h": 18.8,
     "bad": [
      [
       "cannot_sell",
-      "66506 buys but 4851 sells"
+      "71973 buys but 5197 sells"
      ],
      [
       "wash_trading",
-      "6612 trades of $3 in an hour"
+      "6659 trades of $3 in an hour"
      ]
     ]
    },
@@ -1226,13 +1141,13 @@
     "symbol": "SAM",
     "name": "Self Aware Meme",
     "pool": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
-    "liquidity": 38493.78,
-    "volume_24h": 1969170.94,
-    "age_h": 11.2,
+    "liquidity": 37099.18,
+    "volume_24h": 2029836.43,
+    "age_h": 12.1,
     "bad": [
      [
       "thin_liquidity",
-      "$38,494 < $50,000"
+      "$37,099 < $50,000"
      ]
     ]
    },
@@ -1242,17 +1157,17 @@
     "symbol": "YUTO",
     "name": "YUTOCOIN",
     "pool": "5JG3Yg3C2Jk6SURP14Zti4QnBAuPhvPcQjMtok5YeU5W",
-    "liquidity": 11176.09,
-    "volume_24h": 1624735.32,
-    "age_h": 19.6,
+    "liquidity": 11042.8,
+    "volume_24h": 1625728.32,
+    "age_h": 20.5,
     "bad": [
      [
       "thin_liquidity",
-      "$11,176 < $50,000"
+      "$11,043 < $50,000"
      ],
      [
       "wash_trading",
-      "24h volume is 145x the pool"
+      "24h volume is 147x the pool"
      ]
     ]
    },
@@ -1262,45 +1177,13 @@
     "symbol": "SIR",
     "name": "Self-Improving Replicator",
     "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
-    "liquidity": 42197.59,
-    "volume_24h": 1486579.72,
-    "age_h": 46.1,
+    "liquidity": 49082.74,
+    "volume_24h": 1533831.01,
+    "age_h": 46.9,
     "bad": [
      [
       "thin_liquidity",
-      "$42,198 < $50,000"
-     ]
-    ]
-   },
-   {
-    "chain": "solana",
-    "token": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
-    "symbol": "Katniss",
-    "name": "Justice For Katniss",
-    "pool": "9CAHmwcvdawDY9dYeYttAAmgdjwAZdgJ4mrKiZkNr2D4",
-    "liquidity": 16933.65,
-    "volume_24h": 1295169.06,
-    "age_h": 13.2,
-    "bad": [
-     [
-      "thin_liquidity",
-      "$16,934 < $50,000"
-     ]
-    ]
-   },
-   {
-    "chain": "solana",
-    "token": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
-    "symbol": "GABL",
-    "name": "Gabl TV",
-    "pool": "GDYJ7L6dy6PgEfuer8pVN9MumoGMnhHJQzKDbxdD2i3N",
-    "liquidity": 14639.74,
-    "volume_24h": 1291011.68,
-    "age_h": 10.2,
-    "bad": [
-     [
-      "thin_liquidity",
-      "$14,640 < $50,000"
+      "$49,083 < $50,000"
      ]
     ]
    },
@@ -1310,17 +1193,49 @@
     "symbol": "UGR",
     "name": "UGR",
     "pool": "Dr4SV2shW6o4NW7HHEPXzTQ4yWQPxgBTAihTguF5gJCs",
-    "liquidity": 607353.26,
-    "volume_24h": 1250344.25,
-    "age_h": 75.7,
+    "liquidity": 485764.57,
+    "volume_24h": 1304504.05,
+    "age_h": 76.6,
     "bad": [
      [
       "cannot_sell",
-      "138509 buys but 8489 sells"
+      "138489 buys but 8496 sells"
      ],
      [
       "wash_trading",
-      "6388 trades of $0 in an hour"
+      "6424 trades of $10 in an hour"
+     ]
+    ]
+   },
+   {
+    "chain": "solana",
+    "token": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+    "symbol": "GABL",
+    "name": "Gabl TV",
+    "pool": "GDYJ7L6dy6PgEfuer8pVN9MumoGMnhHJQzKDbxdD2i3N",
+    "liquidity": 16128.75,
+    "volume_24h": 1304370.68,
+    "age_h": 11.1,
+    "bad": [
+     [
+      "thin_liquidity",
+      "$16,129 < $50,000"
+     ]
+    ]
+   },
+   {
+    "chain": "solana",
+    "token": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
+    "symbol": "Katniss",
+    "name": "Justice For Katniss",
+    "pool": "9CAHmwcvdawDY9dYeYttAAmgdjwAZdgJ4mrKiZkNr2D4",
+    "liquidity": 15505.36,
+    "volume_24h": 1300570.56,
+    "age_h": 14.1,
+    "bad": [
+     [
+      "thin_liquidity",
+      "$15,505 < $50,000"
      ]
     ]
    },
@@ -1330,33 +1245,17 @@
     "symbol": "P27",
     "name": "PROJECT 2027",
     "pool": "5oKPr4jaMPmbXpojYAi4BEuAd8D8joxV8FQkwxUKuLqJ",
-    "liquidity": 205404.57,
-    "volume_24h": 1190035.38,
-    "age_h": 39.2,
+    "liquidity": 206886.14,
+    "volume_24h": 1182055.22,
+    "age_h": 40.1,
     "bad": [
      [
       "cannot_sell",
-      "141104 buys but 9005 sells"
+      "141034 buys but 9003 sells"
      ],
      [
       "wash_trading",
-      "6391 trades of $0 in an hour"
-     ]
-    ]
-   },
-   {
-    "chain": "solana",
-    "token": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
-    "symbol": "RAT",
-    "name": "rat-sdk",
-    "pool": "4djZKv3F7VKvMV6zuv82s3oaK8FXC86Wan1MZPJFYu95",
-    "liquidity": 25477.82,
-    "volume_24h": 861933.98,
-    "age_h": 27.1,
-    "bad": [
-     [
-      "thin_liquidity",
-      "$25,478 < $50,000"
+      "6422 trades of $0 in an hour"
      ]
     ]
    },
@@ -1366,13 +1265,29 @@
     "symbol": "P27",
     "name": "PROJECT 2027",
     "pool": "4Ksz6X1bR3rDEFeFL9vZ17pUcbsHfmY1XB2r93AhmM6C",
-    "liquidity": 2521165.1,
-    "volume_24h": 733148.73,
-    "age_h": 29.5,
+    "liquidity": 2514401.57,
+    "volume_24h": 742897,
+    "age_h": 30.4,
     "bad": [
      [
       "wash_trading",
-      "2411 trades of $4 in an hour"
+      "2435 trades of $4 in an hour"
+     ]
+    ]
+   },
+   {
+    "chain": "solana",
+    "token": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
+    "symbol": "RAT",
+    "name": "rat-sdk",
+    "pool": "4djZKv3F7VKvMV6zuv82s3oaK8FXC86Wan1MZPJFYu95",
+    "liquidity": 24256.99,
+    "volume_24h": 725650.27,
+    "age_h": 28.0,
+    "bad": [
+     [
+      "thin_liquidity",
+      "$24,257 < $50,000"
      ]
     ]
    },
@@ -1382,9 +1297,9 @@
     "symbol": "LDO",
     "name": "Lido DAO Token",
     "pool": "0xa3f558aebAecAf0e11cA4b2199cC5Ed341edfd74",
-    "liquidity": 1318970.79,
-    "volume_24h": 588956.89,
-    "age_h": 49081.8,
+    "liquidity": 1311251.74,
+    "volume_24h": 576042.43,
+    "age_h": 49082.6,
     "bad": [
      [
       "not_a_memecoin",
@@ -1398,29 +1313,13 @@
     "symbol": "O",
     "name": "o1.exchange",
     "pool": "0x1FB0642cFA71994B7572a104d99CfeC6B58615E4",
-    "liquidity": 24133.56,
-    "volume_24h": 578629.51,
+    "liquidity": 24507.43,
+    "volume_24h": 568407.59,
     "age_h": null,
     "bad": [
      [
       "missing_market_data",
       "created"
-     ]
-    ]
-   },
-   {
-    "chain": "solana",
-    "token": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-    "symbol": "MM",
-    "name": "Market Maker",
-    "pool": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
-    "liquidity": 14224.84,
-    "volume_24h": 568351.3,
-    "age_h": 33.0,
-    "bad": [
-     [
-      "thin_liquidity",
-      "$14,225 < $50,000"
      ]
     ]
    }
